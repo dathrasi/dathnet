@@ -3,7 +3,7 @@
 #knitting
 ***
 
-## I Learned How to Knit This Fall
+# I Learned How to Knit This Fall
 
 Years ago I visited a fancy yarn shop in LA and picked up the first pretty thing I set my eyes on: Noro Tsudio col. 62. I followed the little picture of a pair of needles on the label and bought a singe set of 11 circular needles. That was as far as I got.
 ![[Noro Tsuido Col62.png|206]]

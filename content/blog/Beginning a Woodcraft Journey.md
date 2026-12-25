@@ -2,7 +2,7 @@
 ***
 #woodcraft #power-carving
 ***
-## Beginning a Wood Craft Journey
+# Beginning a Wood Craft Journey
 
 In the beginning of 2025, I was determined to get in to wood craft. I believed it would be as simple as running to the hardware store and picking up a couple tools all the cool youtubers had... Well I ended up getting something more akin to a joke from an infamous craft store, that 'knife' snapped in hours.
 
