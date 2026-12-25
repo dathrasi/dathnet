@@ -1,19 +1,5 @@
 ---
 title: my mortal log
 ---
-1. Not sure if you need to go to folder where site is
-	- cd Vaults
-2. run npx quartz build --serve to run locally and preview changes
-	- ctrl + c to stop it
-3. Use a premade theme by opening quartz.config.yaml
-	- look for
-```
-  - source: "@quartz-themes/core"
-    enabled: true
-    options:
-      theme: Material Gruvbox
-      mode: both
-```
-- find themes at https://github.com/saberzero1/obsidian-theme-archive/blob/master/gallery/README.md
 
 
