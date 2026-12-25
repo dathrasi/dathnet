@@ -12,5 +12,4 @@
       mode: both
 ```
 - find themes at https://github.com/saberzero1/obsidian-theme-archive/blob/master/gallery/README.md
-4. I don't really understand this next part: Hosting
-	- 
+4. I don't really understand hosting
