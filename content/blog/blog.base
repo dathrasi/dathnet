@@ -1,0 +1,13 @@
+views:
+  - type: list
+    name: View
+    filters:
+      and:
+        - file.folder.startsWith("blog")
+        - file.ext == "md"
+        - file.name != "blog"
+    order:
+      - file.name
+      - file.tags
+    indentProperties: false
+    markers: bullet
