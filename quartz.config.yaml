@@ -110,7 +110,6 @@ plugins:
     options:
       theme: Origami
       mode: both
-      styleSettings: /home/dath/Vaults/quartz/content/.obsidian/plugins/obsidian-style-settings/data.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -164,7 +163,7 @@ plugins:
       position: right
       priority: 10
   - source: "@quartz-community/search"
-    enabled: footer
+    enabled: true
     layout:
       position: left
       priority: 20
