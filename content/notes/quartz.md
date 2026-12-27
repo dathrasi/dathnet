@@ -24,3 +24,9 @@
 4. I don't really understand hosting
 	- Follow the steps to setup a gihub page
 	- I had trouble with just copying and pasting from documentation, now that 
+5. To test out changes 
+	- open terminal
+	- go to folder where quartz lives: `cd Vaults/quartz`
+	- `npx quartz build --serve`
+	- now you can visit http://localhost:8080
+6. To publish changes to website, we update our github repository with the following lines in terminal with`npx quartz sync`
