@@ -16,7 +16,7 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
+      header: Arial
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
@@ -108,8 +108,9 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Material Gruvbox
+      theme: Origami
       mode: both
+      styleSettings: /home/dath/Vaults/quartz/content/.obsidian/plugins/obsidian-style-settings/data.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"

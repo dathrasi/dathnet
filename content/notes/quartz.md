@@ -12,4 +12,15 @@
       mode: both
 ```
 - find themes at https://github.com/saberzero1/obsidian-theme-archive/blob/master/gallery/README.md
+- you can also enable style settings
+```
+- source: "@quartz-themes/core"
+	enabled: true
+    options:
+      theme: Material Gruvbox
+      mode: both
+      styleSettings: [path to data.json in Style Settings plugin]
+```
 4. I don't really understand hosting
+	- Follow the steps to setup a gihub page
+	- I had trouble with just copying and pasting from documentation, now that 
