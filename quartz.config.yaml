@@ -16,7 +16,8 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Walter Turncoat
+      title: Walter Turncoat
+      header: Schibsted Grotesk
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
@@ -83,7 +84,7 @@ plugins:
     enabled: true
     order: 30
   - source: "@quartz-community/table-of-contents"
-    enabled: true
+    enabled: false
     order: 50
     layout:
       position: right
