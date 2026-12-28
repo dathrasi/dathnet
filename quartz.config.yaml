@@ -111,6 +111,11 @@ plugins:
     options:
       theme: Origami
       mode: both
+      styleSettings:
+          o-theme-settings@@o-color-accent: "o-red"
+          o-theme-settings@@o-theme-dark: "o-gruvbox-dt"
+          o-theme-settings@@o-list-distinct: false
+          o-theme-settings@@o-colorful-headings: true
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
